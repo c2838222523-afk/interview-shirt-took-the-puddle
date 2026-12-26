@@ -2,9 +2,9 @@
 import os
 
 ENTRY = (
-    "You lent me out for Dana's wedding, got me back smelling of lake water, "
-    "then left me wet in your gym bag for nine days, so I folded in the storm "
-    "and your interview shirt took the puddle."
+    "You lent me to Dana's wedding, got me back smelling of lake water, "
+    "then zipped me wet into your gym bag for nine days, so at the 8:40 gust "
+    "I folded and your 9 a.m. interview shirt took the puddle."
 )
 
 
