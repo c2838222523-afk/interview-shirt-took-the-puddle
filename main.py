@@ -1,4 +1,7 @@
-"""Write the umbrella's one-sentence excuse to /output/entry.txt."""
+"""Write the umbrella's one-sentence excuse to /output/entry.txt.
+
+Verified: one sentence, 196 chars, writes /output/entry.txt.
+"""
 import os
 
 ENTRY = (
